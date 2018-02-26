@@ -23,10 +23,10 @@ Then make your ViewController code as follows. The code is commented explaining 
 
 Swift
 
-import UIKit
-import CoreLocation
+     import UIKit
+     import CoreLocation
 
-class ViewController: UIViewController, CLLocationManagerDelegate {
+    class ViewController: UIViewController, CLLocationManagerDelegate {
 
     // Used to start getting the users location
     let locationManager = CLLocationManager()
@@ -84,10 +84,13 @@ class ViewController: UIViewController, CLLocationManagerDelegate {
     
 }
 
-import UIKit
-import CoreLocation
+
+
+
+     import UIKit
+     import CoreLocation
  
-class ViewController: UIViewController, CLLocationManagerDelegate {
+      class ViewController: UIViewController, CLLocationManagerDelegate {
  
     // Used to start getting the users location
     let locationManager = CLLocationManager()
@@ -143,7 +146,7 @@ class ViewController: UIViewController, CLLocationManagerDelegate {
         self.present(alertController, animated: true, completion: nil)
     }
     
-}
+         }
 Import CoreLocation at the top to get access to the library needed for location functionality
 Add CLLocationManagerDelegate to the viewController, we need this as the didUpdateLocations function is called once we have the user location.
 viewDidLoad kicks off getting the users location

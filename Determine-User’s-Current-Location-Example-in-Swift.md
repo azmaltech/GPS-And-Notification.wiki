@@ -12,15 +12,16 @@ Get user’s current location latitude and longitude
 Info.plist
 For your app to be able to request user’s current location, you will need to open Info.plist file as Source Code and add two new keys and corresponding values like for example I did:
 
- <key>NSLocationAlwaysUsageDescription</key>
- <string>Will you allow this app to always know your location?</string>
- <key>NSLocationWhenInUseUsageDescription</key>
- <string>Do you allow this app to know your current location?</string>
+      <key>NSLocationAlwaysUsageDescription</key>
+      <string>Will you allow this app to always know your location?</string>
+      <key>NSLocationWhenInUseUsageDescription</key>
+      <string>Do you allow this app to know your current location?</string>
 
 Determine User’s Current Location. Complete Example in Swift
-import UIKit
-import CoreLocation
-class ViewController: UIViewController, CLLocationManagerDelegate {
+
+    import UIKit
+    import CoreLocation
+    class ViewController: UIViewController, CLLocationManagerDelegate {
     
     var locationManager:CLLocationManager!
     
@@ -69,4 +70,4 @@ class ViewController: UIViewController, CLLocationManagerDelegate {
     {
         print("Error \(error)")
     }
-}
+     }

@@ -3,8 +3,8 @@ http://www.thomashanning.com/push-notifications-local-notifications-tutorial/
      import UserNotifications
 
         @available(iOS 10.0, *)
-@UIApplicationMain
-class AppDelegate: UIResponder, UIApplicationDelegate, GIDSignInDelegate, UNUserNotificationCenterDelegate{
+     @UIApplicationMain
+     class AppDelegate: UIResponder, UIApplicationDelegate, GIDSignInDelegate, UNUserNotificationCenterDelegate{
     
     var window: UIWindow?
     
@@ -39,3 +39,23 @@ class AppDelegate: UIResponder, UIApplicationDelegate, GIDSignInDelegate, UNUser
         return true
         }
     
+
+      class HomeViewCon: UIViewController {
+
+      override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        
+        // notification
+        let content = UNMutableNotificationContent()
+        content.title = "70 Doors"
+        content.body = "custom message"
+        content.sound = UNNotificationSound.default()
+        
+        let trigger = UNTimeIntervalNotificationTrigger(timeInterval: 10, repeats: false)
+        
+        let request = UNNotificationRequest(identifier: "testIdentifier", content: content, trigger: trigger)
+        
+        UNUserNotificationCenter.current().add(request, withCompletionHandler: nil)
+      }
+       }
